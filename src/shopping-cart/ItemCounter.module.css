@@ -1,0 +1,13 @@
+.itemRow{
+    display:flex;
+    margin: 10px;
+    gap: 10px;
+}
+
+.spanStyles{
+    width: 60px;
+}
+
+.counter{
+    width: 10px;
+}
